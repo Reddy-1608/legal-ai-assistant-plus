@@ -1,0 +1,4 @@
+{"saas_agreement.txt": {
+  "clauses": ["term_renewal", "payment", "termination", "liability", "data_protection", "confidentiality", "non_compete", "governing_law"],
+  "risks": ["auto_renewal_long_notice", "high_late_interest", "one_sided_termination", "unlimited_customer_liability", "low_supplier_cap", "unrestricted_data_transfer", "long_non_compete", "foreign_governing_law"]},
+ "conflicts": ["fees", "payment_days", "governing_law"]}
